@@ -1,0 +1,6 @@
+f = open("wplus_demo.txt", "w+")
+print("Mode:", f.mode)
+f.write("Hello from w+ mode.\n")
+f.seek(0)
+print(f.read())
+f.close()
